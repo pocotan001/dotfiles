@@ -1,33 +1,33 @@
 {
-  "version": 2,
   "skills": {
     "chrome-extensions": {
-      "source": "GoogleChrome/modern-web-guidance",
       "commit": "64a6d708f5a43f2cd3fde5d4d7db3905ba1bdf65",
-      "sourceType": "github",
+      "computedHash": "802ef1e0135ebd69e0eec533914754ba8ed0f080af86e55400de6e7fb22e6bae",
       "skillPath": "skills/chrome-extensions/SKILL.md",
-      "computedHash": "802ef1e0135ebd69e0eec533914754ba8ed0f080af86e55400de6e7fb22e6bae"
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
     },
     "modern-web-guidance": {
-      "source": "GoogleChrome/modern-web-guidance",
-      "commit": "64a6d708f5a43f2cd3fde5d4d7db3905ba1bdf65",
-      "sourceType": "github",
+      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "computedHash": "3bbe99737af239ef4acf33763f7cdf2c9695a0f9a46d07597908a264708d7002",
       "skillPath": "skills/modern-web-guidance/SKILL.md",
-      "computedHash": "d9f3ceba8b5c77b12ae6f852932a349843ce086d03ce76ab5e2257e7e5acd16d"
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
     },
     "natural-japanese": {
-      "source": "coji/natural-japanese",
       "commit": "840bd400cbcb64c8b64d492a144da54fc05776c5",
-      "sourceType": "github",
+      "computedHash": "40683c3c92259a33ba7e52cd5c65311de55103a4c9275ab832408704a6b6e81b",
       "skillPath": "skills/natural-japanese/SKILL.md",
-      "computedHash": "40683c3c92259a33ba7e52cd5c65311de55103a4c9275ab832408704a6b6e81b"
+      "source": "coji/natural-japanese",
+      "sourceType": "github"
     },
     "skill-creator": {
-      "source": "anthropics/skills",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-      "sourceType": "github",
+      "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc",
       "skillPath": "skills/skill-creator/SKILL.md",
-      "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
