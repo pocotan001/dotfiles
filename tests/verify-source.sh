@@ -10,7 +10,8 @@ for file in \
   dot_zshenv \
   dot_config/zsh/dot_zshrc \
   dot_config/git/config \
-  dot_claude/settings.json \
+  assets/claude-settings.json \
+  dot_claude/modify_settings.json.tmpl \
   dot_claude/CLAUDE.md \
   dot_agents/AGENTS.md \
   dot_codex/symlink_AGENTS.md \
@@ -36,7 +37,7 @@ done
 zsh -n "$repo/dot_zshenv" "$repo/dot_config/zsh/dot_zprofile" "$repo/dot_config/zsh/dot_zshrc"
 
 python3 -c 'import json, sys; [json.load(open(path)) for path in sys.argv[1:]]' \
-  "$repo/dot_claude/settings.json" "$repo/dot_codex/hooks.json"
+  "$repo/assets/claude-settings.json"
 python3 -c 'import sys; compile(open(sys.argv[1]).read(), sys.argv[1], "exec")' \
   "$repo/dot_agents/skills/pr-address-comments/scripts/fetch_comments.py"
 home_path="/$(printf '%s' Users)/"

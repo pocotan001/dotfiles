@@ -1,0 +1,5 @@
+#!/bin/sh
+# Settings come from assets/claude-settings.json. Orca writes the hooks, so keep whatever hooks the current file has.
+set -eu
+/usr/bin/jq --slurp --slurpfile base {{ joinPath .chezmoi.sourceDir "assets/claude-settings.json" | quote }} \
+  '(.[0].hooks // null) as $hooks | $base[0] + (if $hooks then {hooks: $hooks} else {} end)'

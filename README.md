@@ -41,6 +41,11 @@ Agency Agents is installed at the revision in
 `assets/agents/`, not from a moving branch. pstack is installed as an official
 Claude Code plugin, and Ponytail is installed for Codex through its vendor CLI.
 
+Orca writes its own agent hooks, so they are not versioned here. Claude
+settings live in `assets/claude-settings.json`, and chezmoi merges them into
+`~/.claude/settings.json` while keeping the hooks already in that file.
+`~/.codex/hooks.json` is left to Orca entirely.
+
 After Ponytail is installed or updated, review its hooks in Codex with
 `/hooks`; hook trust is intentionally a per-machine decision.
 
